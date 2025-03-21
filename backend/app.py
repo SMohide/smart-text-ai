@@ -1,10 +1,10 @@
 import streamlit as st
 import requests
-from home import home_page  
+from services.home import home_page  
 
 st.set_page_config(page_title="AI Document Processor", layout="wide")
 
-API_URL = "http://127.0.0.1:8000"  
+API_URL = "http://127.0.0.1:8000"
 
 st.sidebar.title("🔍 Features")
 selected_function = st.sidebar.radio(
@@ -14,12 +14,12 @@ selected_function = st.sidebar.radio(
 
 # Load Home Page
 if selected_function == "🏠 Home":
-    home_page()  
+    home_page()
 
 # File upload helper function
 def upload_file_and_post(endpoint: str, file):
-    files = {"file": (file.name, file.getvalue())}
-    response = requests.post(f"{API_URL}/{endpoint}/", files=files)
+    files = {"file": (file.name, file.getvalue(), file.type)}
+    response = requests.post(f"{API_URL}/{endpoint}", files=files)
     return response
 
 # Summarize Text

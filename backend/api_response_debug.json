@@ -1,0 +1,34 @@
+{
+    "candidates": [
+        {
+            "content": {
+                "parts": [
+                    {
+                        "text": "The Smart AI Text Processing System is an AI-powered tool that streamlines document processing using Google Gemini Flash API, Streamlit, and other Python libraries. It extracts text (including from multi-column PDFs and DOCX files) and images, summarizes long documents, translates and transliterates text into multiple languages, and answers questions based on document content. The system aims to automate document handling, enhance productivity, and provide an intuitive user interface. Key functionalities include text extraction (using PyMuPDF and pdfplumber), image extraction, summarization, translation, transliteration, and a question-answering system. The conclusion emphasizes the system's ability to improve productivity for users needing quick and reliable text analysis.\n"
+                    }
+                ],
+                "role": "model"
+            },
+            "finishReason": "STOP",
+            "avgLogprobs": -0.2546750174628364
+        }
+    ],
+    "usageMetadata": {
+        "promptTokenCount": 736,
+        "candidatesTokenCount": 144,
+        "totalTokenCount": 880,
+        "promptTokensDetails": [
+            {
+                "modality": "TEXT",
+                "tokenCount": 736
+            }
+        ],
+        "candidatesTokensDetails": [
+            {
+                "modality": "TEXT",
+                "tokenCount": 144
+            }
+        ]
+    },
+    "modelVersion": "gemini-2.0-flash"
+}
